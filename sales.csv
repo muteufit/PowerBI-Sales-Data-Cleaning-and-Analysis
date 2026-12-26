@@ -1,0 +1,56 @@
+OrderID,Date,CustomerName,Region,ProductCategory,Quantity,UnitPrice,Discount,TotalSales
+ORD-1000,11-12-2023,jane smith,North,Office  Supplies,5,55.74,5%,264.76
+ORD-1001,2023/04/10,Grace Lee,Central,Electronics,9,$274.75,5%,2349.11
+ORD-1002,2023-06-01,Charlie Brown,East,Furniture,6,182.69,,ERROR
+ORD-1003,2023-08-20,Grace Lee,South,Electroncs,2,311.17,0.05,591.22
+ORD-1004,12 May 2023,jane smith,West,Apparel,2,$417.88,0.15,710.4
+ORD-1005,11-12-2023,jane smith,Central,Office  Supplies,3,$233.82,0.1,631.31
+ORD-1006,invalid_date,  John Doe ,West,Apparel,1,37.76,0.1,33.98
+ORD-1007,11-12-2023,frank wilson,East,Office Supplies,3,135.06,10%,364.66
+ORD-1008,15/02/2023,  John Doe ,South,Furniture,3,36.45,0.05,103.88
+ORD-1009,11-12-2023,Grace Lee,Nroth,Apparel,6,229.59,0.1,1239.79
+ORD-1010,2023-02-30,Charlie Brown,West,furniture,4,271.99,,ERROR
+ORD-1011,2023-06-01,frank wilson,North,Electronics,6,$157.22,5%,896.15
+ORD-1012,2023-02-30,jane smith,West,Apparel,3,$277.15,20%,665.16
+ORD-1013,invalid_date,BOB WILLIAMS,Nroth,Electroncs,6,$64.9,0.1,350.46
+ORD-1014,15/02/2023,  John Doe ,West,Electronics,1,122.81,20%,98.25
+ORD-1015,invalid_date,  Eva Davis  ,West,Electronics,2,208.5,5%,396.15
+ORD-1016,2023-06-01,jane smith,West,Furniture,4,95.83,,ERROR
+ORD-1017,invalid_date,Grace Lee,South,Electronics,9,463.55,0.1,3754.76
+ORD-1018,03-20-2023,  Eva Davis  ,North,Electroncs,5,146.2,20%,584.8
+ORD-1019,2023/04/10,  John Doe ,Central,Office  Supplies,9,29.82,0.05,254.96
+ORD-1020,03-20-2023,jane smith,Central,Electronics,4,286.99,,ERROR
+ORD-1021,11-12-2023,Henry Taylor,Central,furniture,6,$359.51,0.15,1833.5
+ORD-1022,invalid_date,jane smith,North,Electroncs,10,$41.26,15%,350.71
+ORD-1023,2023-06-01,Charlie Brown,East,Electroncs,9,493.68,0.15,3776.65
+ORD-1024,03-20-2023,Charlie Brown,South,Electronics,9,109.26,0.2,786.67
+ORD-1025,2023-02-30,  John Doe ,South,Office  Supplies,,$170.11,0.1,
+ORD-1026,2023-08-20,Grace Lee,SOUTH,furniture,1,$347.05,,ERROR
+ORD-1027,2023-06-01,Henry Taylor,West,Furniture,7,450.0,0.1,2835.0
+ORD-1028,15/02/2023,David Miller,West,Apparel,7,$463.25,0.1,-2918.47
+ORD-1029,2023/12/25,David Miller,SOUTH,Apparel,4,58.51,0.2,187.23
+ORD-1030,invalid_date,BOB WILLIAMS,West,Electronics,4,39.36,15%,133.82
+ORD-1031,12 May 2023,Alice Johnson,Central,Office Supplies,1,365.63,0.2,292.5
+ORD-1032,2023-01-15,  Eva Davis  ,North,furniture,9,$369.83,0.15,2829.2
+ORD-1033,2023-02-30,jane smith,Nroth,furniture,5,350.12,0.2,1400.48
+ORD-1034,03-20-2023,Henry Taylor,Central,Office Supplies,,147.02,0.2,
+ORD-1035,2023-08-20,BOB WILLIAMS,West,Electroncs,3,333.61,0.1,900.75
+ORD-1036,invalid_date,BOB WILLIAMS,East,Electronics,1,$425.62,0.1,383.06
+ORD-1037,2023-08-20,  Eva Davis  ,West,Furniture,1,443.31,20%,354.65
+ORD-1038,2023-02-30,jane smith,East,Furniture,8,299.75,0.2,1918.4
+ORD-1039,03-20-2023,frank wilson,East,Office Supplies,4,389.95,15%,1325.83
+ORD-1040,2023-06-01,Grace Lee,South,Furniture,3,$354.68,0.2,851.23
+ORD-1041,2023-02-30,  Eva Davis  ,SOUTH,Apparel,,440.93,0.15,
+ORD-1042,2023-02-30,  Eva Davis  ,West,Office  Supplies,9,$246.67,0.2,1776.02
+ORD-1043,invalid_date,  Eva Davis  ,East,Apparel,8,269.39,0.05,2047.36
+ORD-1044,2023-02-30,frank wilson,East,Electronics,5,166.79,0.2,667.16
+ORD-1045,2023-08-20,  John Doe ,West,Electronics,6,$478.86,,ERROR
+ORD-1046,2023/04/10,BOB WILLIAMS,North,furniture,3,61.62,15%,157.13
+ORD-1047,2023/12/25,jane smith,East,Office Supplies,2,290.02,10%,522.04
+ORD-1048,2023-02-30,BOB WILLIAMS,South,Office  Supplies,5,64.92,0.2,259.68
+ORD-1049,30/09/2023,David Miller,North,Apparel,7,480.59,20%,2691.3
+ORD-1005,11-12-2023,Charlie Brown,Central,Apparel,9,413.74,0.05,3537.48
+ORD-1012,2023/04/10,frank wilson,Central,furniture,7,165.88,0.15,986.99
+ORD-1025,12 May 2023,Grace Lee,North,furniture,4,246.85,0.2,789.92
+ORD-1000,15/02/2023,Charlie Brown,West,Electroncs,4,239.26,0.15,813.48
+ORD-1040,12 May 2023,Charlie Brown,Nroth,Furniture,2,372.73,0.2,596.37
